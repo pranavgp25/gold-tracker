@@ -2,38 +2,38 @@
   "date": "2026-12-03",
   "record": {
     "date": "2026-12-03",
-    "k24": 12685.0,
-    "k22": 11629.0,
-    "k18": 9517.0,
+    "k24": 13008.0,
+    "k22": 11925.0,
+    "k18": 9760.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12686.0,
-    "spread_pct": 0.008,
+    "cross_check_median_24": 12685.0,
+    "spread_pct": 2.514,
     "outlier_sources": [],
-    "india_premium": 1.1574,
-    "usd_inr": 92.99,
+    "india_premium": 1.1563,
+    "usd_inr": 92.97,
     "stale": false
   },
   "signal": {
     "verdict": "ACCUMULATE",
     "reasons": [
-      "price (₹12,685) is below the 30-day average (₹13,365)",
-      "rupee weakened 0.53% vs USD — may keep local gold elevated"
+      "price (₹13,008) is below the 30-day average (₹13,376)",
+      "rupee weakened 0.51% vs USD — may keep local gold elevated"
     ],
     "confidence": "full",
     "features": {
-      "price": 12685.0,
-      "sma7": 12718.0,
-      "sma30": 13364.9,
-      "pos30": 0.1504,
-      "drawdown_pct": 13.217,
+      "price": 13008.0,
+      "sma7": 12764.14,
+      "sma30": 13375.67,
+      "pos30": 0.2924,
+      "drawdown_pct": 11.008,
       "down_streak": 0,
-      "d1_pct": 1.076,
-      "d3_pct": -0.267,
-      "inr_d1_pct": 0.53,
+      "d1_pct": 3.649,
+      "d3_pct": 2.272,
+      "inr_d1_pct": 0.508,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-02",
-  "updated_at_utc": "2026-12-03T03:05:29.135729+00:00"
+  "updated_at_utc": "2026-12-03T15:18:01.141283+00:00"
 }
