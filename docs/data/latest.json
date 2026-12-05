@@ -1,39 +1,40 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "record": {
-    "date": "2026-12-04",
-    "k24": 12730.0,
-    "k22": 11670.0,
-    "k18": 9551.0,
+    "date": "2026-12-05",
+    "k24": 13215.0,
+    "k22": 12115.0,
+    "k18": 9915.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12612.5,
-    "spread_pct": 1.846,
-    "outlier_sources": [],
-    "india_premium": 1.1241,
+    "cross_check_median_24": 12729.0,
+    "spread_pct": 5.656,
+    "outlier_sources": [
+      "policybazaar"
+    ],
+    "india_premium": 1.1642,
     "usd_inr": 92.98,
     "stale": false
   },
   "signal": {
-    "verdict": "BUY",
+    "verdict": "ACCUMULATE",
     "reasons": [
-      "price fell 2.14% today",
-      "and is below the 7-day average (₹12,746) — a real dip, not a bounce"
+      "price (₹13,215) is below the 30-day average (₹13,277)"
     ],
     "confidence": "full",
     "features": {
-      "price": 12730.0,
-      "sma7": 12746.29,
-      "sma30": 13323.5,
-      "pos30": 0.1702,
-      "drawdown_pct": 12.91,
-      "down_streak": 1,
-      "d1_pct": -2.137,
-      "d3_pct": 0.912,
-      "inr_d1_pct": 0.011,
+      "price": 13215.0,
+      "sma7": 12805.43,
+      "sma30": 13276.77,
+      "pos30": 0.409,
+      "drawdown_pct": 8.705,
+      "down_streak": 0,
+      "d1_pct": 3.81,
+      "d3_pct": 5.299,
+      "inr_d1_pct": 0.0,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T21:12:28.664741+00:00"
+  "updated_at_utc": "2026-12-05T12:35:11.950459+00:00"
 }
