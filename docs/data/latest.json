@@ -6,11 +6,9 @@
     "k22": 12115.0,
     "k18": 9915.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12729.0,
-    "spread_pct": 5.656,
-    "outlier_sources": [
-      "policybazaar"
-    ],
+    "cross_check_median_24": 13012.5,
+    "spread_pct": 3.065,
+    "outlier_sources": [],
     "india_premium": 1.1642,
     "usd_inr": 92.98,
     "stale": false
@@ -36,5 +34,5 @@
     }
   },
   "last_dip_alert_date": "2026-12-04",
-  "updated_at_utc": "2026-12-05T12:35:11.950459+00:00"
+  "updated_at_utc": "2026-12-05T20:55:14.600031+00:00"
 }
