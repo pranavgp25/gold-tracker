@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "record": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "k24": 13215.0,
     "k22": 12115.0,
     "k18": 9915.0,
@@ -16,23 +16,23 @@
   "signal": {
     "verdict": "ACCUMULATE",
     "reasons": [
-      "price (₹13,215) is below the 30-day average (₹13,277)"
+      "price (₹13,215) is below the 30-day average (₹13,239)"
     ],
     "confidence": "full",
     "features": {
       "price": 13215.0,
-      "sma7": 12805.43,
-      "sma30": 13276.77,
+      "sma7": 12864.57,
+      "sma30": 13238.57,
       "pos30": 0.409,
       "drawdown_pct": 8.705,
       "down_streak": 0,
-      "d1_pct": 3.81,
-      "d3_pct": 5.299,
+      "d1_pct": 0.0,
+      "d3_pct": 1.591,
       "inr_d1_pct": 0.0,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-04",
-  "updated_at_utc": "2026-12-05T20:55:14.600031+00:00"
+  "updated_at_utc": "2026-12-06T12:35:42.725398+00:00"
 }
