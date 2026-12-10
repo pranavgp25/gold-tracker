@@ -2,37 +2,38 @@
   "date": "2026-12-10",
   "record": {
     "date": "2026-12-10",
-    "k24": 13116.0,
-    "k22": 12024.0,
-    "k18": 9841.0,
+    "k24": 13123.0,
+    "k22": 12040.0,
+    "k18": 9854.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 13117.0,
-    "spread_pct": 0.008,
+    "cross_check_median_24": 12927.0,
+    "spread_pct": 2.987,
     "outlier_sources": [],
-    "india_premium": 1.1657,
-    "usd_inr": 92.5,
+    "india_premium": 1.1832,
+    "usd_inr": 92.78,
     "stale": false
   },
   "signal": {
     "verdict": "HOLD",
     "reasons": [
-      "price is mid-range — no strong signal either way"
+      "price is mid-range — no strong signal either way",
+      "rupee weakened 0.30% vs USD — may keep local gold elevated"
     ],
     "confidence": "full",
     "features": {
-      "price": 13116.0,
-      "sma7": 13087.43,
-      "sma30": 13071.0,
-      "pos30": 0.4134,
-      "drawdown_pct": 7.718,
-      "down_streak": 2,
-      "d1_pct": -0.008,
-      "d3_pct": 0.114,
-      "inr_d1_pct": 0.0,
+      "price": 13123.0,
+      "sma7": 13088.43,
+      "sma30": 13071.23,
+      "pos30": 0.4171,
+      "drawdown_pct": 7.669,
+      "down_streak": 0,
+      "d1_pct": 0.046,
+      "d3_pct": 0.168,
+      "inr_d1_pct": 0.303,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-07",
-  "updated_at_utc": "2026-12-10T03:40:48.974126+00:00"
+  "updated_at_utc": "2026-12-10T18:54:27.880568+00:00"
 }
