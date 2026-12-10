@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "record": {
-    "date": "2026-12-09",
-    "k24": 13117.0,
-    "k22": 12025.0,
-    "k18": 9842.0,
+    "date": "2026-12-10",
+    "k24": 13116.0,
+    "k22": 12024.0,
+    "k18": 9841.0,
     "primary_source": "goodreturns",
     "cross_check_median_24": 13117.0,
-    "spread_pct": 0.0,
+    "spread_pct": 0.008,
     "outlier_sources": [],
-    "india_premium": 1.164,
+    "india_premium": 1.1657,
     "usd_inr": 92.5,
     "stale": false
   },
@@ -20,19 +20,19 @@
     ],
     "confidence": "full",
     "features": {
-      "price": 13117.0,
-      "sma7": 13072.0,
-      "sma30": 13109.93,
-      "pos30": 0.3988,
-      "drawdown_pct": 8.17,
-      "down_streak": 1,
+      "price": 13116.0,
+      "sma7": 13087.43,
+      "sma30": 13071.0,
+      "pos30": 0.4134,
+      "drawdown_pct": 7.718,
+      "down_streak": 2,
       "d1_pct": -0.008,
-      "d3_pct": -0.742,
-      "inr_d1_pct": -0.043,
+      "d3_pct": 0.114,
+      "inr_d1_pct": 0.0,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-07",
-  "updated_at_utc": "2026-12-09T17:20:11.626177+00:00"
+  "updated_at_utc": "2026-12-10T03:40:48.974126+00:00"
 }
