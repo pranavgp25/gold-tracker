@@ -1493,15 +1493,15 @@
     },
     {
       "date": "2026-12-14",
-      "k24": 12952.0,
-      "k22": 11874.0,
-      "k18": 9718.0,
+      "k24": 12861.0,
+      "k22": 11790.0,
+      "k18": 9649.0,
       "primary_source": "goodreturns",
-      "cross_check_median_24": 12758.0,
-      "spread_pct": 3.011,
+      "cross_check_median_24": 12665.0,
+      "spread_pct": 3.048,
       "outlier_sources": [],
-      "india_premium": 1.1782,
-      "usd_inr": 92.42,
+      "india_premium": 1.1846,
+      "usd_inr": 92.19,
       "stale": false
     }
   ]
