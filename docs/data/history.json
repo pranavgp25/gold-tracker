@@ -1523,11 +1523,11 @@
       "k22": 11725.0,
       "k18": 9596.0,
       "primary_source": "goodreturns",
-      "cross_check_median_24": 12603.0,
-      "spread_pct": 2.924,
+      "cross_check_median_24": 12595.5,
+      "spread_pct": 3.041,
       "outlier_sources": [],
-      "india_premium": 1.1838,
-      "usd_inr": 92.0,
+      "india_premium": 1.1802,
+      "usd_inr": 92.1,
       "stale": false
     }
   ]
