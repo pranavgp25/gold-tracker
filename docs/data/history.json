@@ -1594,6 +1594,19 @@
       "india_premium": 1.1834,
       "usd_inr": 92.38,
       "stale": false
+    },
+    {
+      "date": "2026-12-22",
+      "k24": 12604.0,
+      "k22": 11555.0,
+      "k18": 9457.0,
+      "primary_source": "goodreturns",
+      "cross_check_median_24": 12525.5,
+      "spread_pct": 3.07,
+      "outlier_sources": [],
+      "india_premium": 1.1782,
+      "usd_inr": 92.38,
+      "stale": false
     }
   ]
 }
