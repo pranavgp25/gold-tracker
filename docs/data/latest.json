@@ -6,18 +6,19 @@
     "k22": 11555.0,
     "k18": 9457.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12525.5,
-    "spread_pct": 3.07,
+    "cross_check_median_24": 12413.0,
+    "spread_pct": 3.031,
     "outlier_sources": [],
-    "india_premium": 1.1782,
-    "usd_inr": 92.38,
+    "india_premium": 1.1758,
+    "usd_inr": 92.8,
     "stale": false
   },
   "signal": {
     "verdict": "BUY",
     "reasons": [
       "price fell 0.90% today",
-      "and is below the 7-day average (₹12,739) — a real dip, not a bounce"
+      "and is below the 7-day average (₹12,739) — a real dip, not a bounce",
+      "rupee weakened 0.46% vs USD — may keep local gold elevated"
     ],
     "confidence": "full",
     "features": {
@@ -29,11 +30,11 @@
       "down_streak": 2,
       "d1_pct": -0.904,
       "d3_pct": -1.246,
-      "inr_d1_pct": 0.0,
+      "inr_d1_pct": 0.455,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T10:45:48.280611+00:00"
+  "updated_at_utc": "2026-12-22T19:38:36.052333+00:00"
 }
