@@ -1627,11 +1627,11 @@
       "k22": 11655.0,
       "k18": 9539.0,
       "primary_source": "goodreturns",
-      "cross_check_median_24": 12434.5,
-      "spread_pct": 3.722,
+      "cross_check_median_24": 12520.0,
+      "spread_pct": 3.036,
       "outlier_sources": [],
-      "india_premium": 1.1662,
-      "usd_inr": 92.85,
+      "india_premium": 1.1708,
+      "usd_inr": 92.89,
       "stale": false
     }
   ]
