@@ -1679,11 +1679,11 @@
       "k22": 11560.0,
       "k18": 9461.0,
       "primary_source": "goodreturns",
-      "cross_check_median_24": 12481.5,
-      "spread_pct": 2.038,
+      "cross_check_median_24": 12418.5,
+      "spread_pct": 3.037,
       "outlier_sources": [],
-      "india_premium": 1.165,
-      "usd_inr": 92.89,
+      "india_premium": 1.1672,
+      "usd_inr": 93.5,
       "stale": false
     }
   ]

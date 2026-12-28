@@ -6,18 +6,19 @@
     "k22": 11560.0,
     "k18": 9461.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12481.5,
-    "spread_pct": 2.038,
+    "cross_check_median_24": 12418.5,
+    "spread_pct": 3.037,
     "outlier_sources": [],
-    "india_premium": 1.165,
-    "usd_inr": 92.89,
+    "india_premium": 1.1672,
+    "usd_inr": 93.5,
     "stale": false
   },
   "signal": {
     "verdict": "STRONG BUY",
     "reasons": [
       "price is near the 30-day low (position 9% of the range)",
-      "and below the 30-day average (₹12,836)"
+      "and below the 30-day average (₹12,836)",
+      "rupee weakened 0.66% vs USD — may keep local gold elevated"
     ],
     "confidence": "full",
     "features": {
@@ -29,11 +30,11 @@
       "down_streak": 1,
       "d1_pct": -1.028,
       "d3_pct": -1.028,
-      "inr_d1_pct": 0.0,
+      "inr_d1_pct": 0.657,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-28",
-  "updated_at_utc": "2026-12-28T12:24:49.053509+00:00"
+  "updated_at_utc": "2026-12-28T22:59:39.574363+00:00"
 }
