@@ -6,11 +6,11 @@
     "k22": 11565.0,
     "k18": 9465.0,
     "primary_source": "goodreturns",
-    "cross_check_median_24": 12354.5,
-    "spread_pct": 3.595,
+    "cross_check_median_24": 12389.5,
+    "spread_pct": 3.575,
     "outlier_sources": [],
-    "india_premium": 1.1801,
-    "usd_inr": 93.68,
+    "india_premium": 1.1711,
+    "usd_inr": 93.53,
     "stale": false
   },
   "signal": {
@@ -29,11 +29,11 @@
       "down_streak": 0,
       "d1_pct": 0.558,
       "d3_pct": 0.04,
-      "inr_d1_pct": 0.0,
+      "inr_d1_pct": -0.16,
       "is_new_window_low": false,
       "window_size": 30
     }
   },
   "last_dip_alert_date": "2026-12-30",
-  "updated_at_utc": "2026-12-31T11:33:03.532636+00:00"
+  "updated_at_utc": "2026-12-31T20:14:09.121229+00:00"
 }
